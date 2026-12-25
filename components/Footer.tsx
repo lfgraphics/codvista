@@ -102,7 +102,7 @@ const Footer = () => {
                 </Link>
               </li>
             </ul>
-            <div className="mt-3 border-t border-t-gray-500 mr-6">
+            <div className="mt-3 border-t border-t-gray-500 mr-6 hidden">
               <h3 className="text-lg font-bold pb-2 pt-3">Socials</h3>
               <div className="flex gap-3">
                 <a
