@@ -23,6 +23,18 @@ const nextConfig = {
                 hostname: 'images.unsplash.com',
                 port: '',
                 pathname: '/**',
+            },
+            {
+                protocol: 'https',
+                hostname: 's3.feeease.com',
+                port: '',
+                pathname: '/**'
+            },
+            {
+                protocol: 'https',
+                hostname: 'kemisto.com',
+                port: '',
+                pathname: '/**'
             }
         ],
     },

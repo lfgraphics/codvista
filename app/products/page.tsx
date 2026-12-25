@@ -1,6 +1,6 @@
 import Container from "@/components/ui/container";
 import Image from "next/image";
-import { GraduationCap, Package } from "lucide-react";
+import { GraduationCap, Pill } from "lucide-react";
 import RedirectButton from "@/components/ui/redirectButton";
 
 export const metadata = {
@@ -29,7 +29,7 @@ const ProductsPage = () => {
               </div>
               <h2 className="text-3xl font-bold mb-4">FeeEase</h2>
               <p className="text-gray-400 mb-6 text-lg">
-                A comprehensive school management system designed to simplify fee collection, automate parent communication via WhatsApp, and manage accurate financial records.
+                A school fee management system for modern educational institutions. Schools generate fees and track invoices for every student, and parents receive fee receipts and reminders directly on WhatsApp. Staff and parents sign in with a secure OTP, and each student's academic and financial history is available at a glance. Each school runs on its own deployment with its own database, branding and fee structure, so school groups can manage several institutions on one platform.
               </p>
               <div className="flex flex-wrap gap-2 mb-8">
                 <span className="px-3 py-1 rounded-full bg-blue-500/20 text-blue-400 text-sm border border-blue-500/20">EdTech</span>
@@ -38,7 +38,7 @@ const ProductsPage = () => {
               </div>
               <div className="rounded-xl overflow-hidden mb-8 border border-white/10">
                 <Image
-                  src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?q=80&w=600&auto=format&fit=crop"
+                  src="https://s3.feeease.com/blogs-media/blogs/uploads/1796280024815-Best-School-Fee-Management-Software-in-India.webp"
                   alt="FeeEase Preview"
                   width={600}
                   height={300}
@@ -52,15 +52,34 @@ const ProductsPage = () => {
             </div>
           </div>
 
-          {/* Placeholder for future products */}
-          <div className="bg-white/5 border border-white/10 border-dashed rounded-2xl p-8 flex flex-col items-center justify-center text-center">
-            <div className="w-16 h-16 rounded-xl bg-gray-800 flex items-center justify-center mb-6 opacity-30">
-              <Package className="text-white" size={32} />
+          {/* Kemisto Card */}
+          <div className="text-left bg-white/5 border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all flex flex-col justify-between">
+            <div>
+              <div className="w-16 h-16 rounded-xl bg-emerald-600 flex items-center justify-center mb-6">
+                <Pill className="text-white" size={32} />
+              </div>
+              <h2 className="text-3xl font-bold mb-4">Kemisto</h2>
+              <p className="text-gray-400 mb-6 text-lg">
+                A website and business workspace for Indian medical stores. Pharmacies publish their own mobile-friendly site with live medicine availability, store details, licence and pharmacist information, and a branded QR display for the counter. Stock can be added by hand or imported from a CSV report, with separate branches and staff roles.
+              </p>
+              <div className="flex flex-wrap gap-2 mb-8">
+                <span className="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-sm border border-emerald-500/20">Healthcare</span>
+                <span className="px-3 py-1 rounded-full bg-blue-500/20 text-blue-400 text-sm border border-blue-500/20">Retail</span>
+                <span className="px-3 py-1 rounded-full bg-purple-500/20 text-purple-400 text-sm border border-purple-500/20">SaaS</span>
+              </div>
+              <div className="rounded-xl overflow-hidden mb-8 border border-white/10">
+                <Image
+                  src="https://kemisto.com/pharmacy-front-review.webp"
+                  alt="Kemisto Preview"
+                  width={600}
+                  height={300}
+                  className="w-full h-auto"
+                />
+              </div>
             </div>
-            <h2 className="text-3xl font-bold mb-4 text-gray-500 italic">More Products Coming Soon</h2>
-            <p className="text-gray-600 mb-6 text-lg">
-              We're currently developing more internal platforms to solve complex challenges in E-commerce, Healthcare, and beyond. Stay tuned!
-            </p>
+            <div className="flex gap-4">
+              <RedirectButton text="Visit Kemisto" url="https://kemisto.com" />
+            </div>
           </div>
 
         </div>
