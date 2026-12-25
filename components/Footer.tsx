@@ -90,7 +90,7 @@ const Footer = () => {
             <ul>
               <li>
                 <p className="text-xs">
-                  Gorakhpur, Uttar Pradesh 273001
+                  Summit Building, TCG 3/3, Padera - Raebareli Rd, Vibhuti Khand, Gomti Nagar, Lucknow, Uttar Pradesh, 226010
                 </p>
               </li>
               <li className="text-xs">
@@ -99,24 +99,6 @@ const Footer = () => {
                   className="hover:text-blue-700"
                 >
                   support@codvista.com
-                </Link>
-              </li>
-              <li className="text-xs">
-                <Link
-                  title="Taha Kazmi's Contact Number"
-                  href="tel:+916393440986"
-                  className="text-blue-600 hover:text-purple-600 visited:text-purple-600"
-                >
-                  +91 6393 4409 86
-                </Link>
-              </li>
-              <li className="text-xs">
-                <Link
-                  title="Yusuf Khan's Contact Number"
-                  href="tel:+919005228782"
-                  className="text-blue-600 hover:text-purple-600 visited:text-purple-600"
-                >
-                  +91 9005 2287 82
                 </Link>
               </li>
             </ul>

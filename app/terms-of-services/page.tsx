@@ -86,14 +86,14 @@ export default function TermsOfService() {
           of our services after any changes indicates your acceptance of the new
           Terms.
         </p>
-        <h2 className="text-2xl font-semibold mb-2">Governing Law</h2>
+        {/* <h2 className="text-2xl font-semibold mb-2">Governing Law</h2>
         <p className="mb-4">
           These Terms shall be governed by and construed in accordance with the
           laws of India, without regard to its conflict of law principles. Any
           disputes arising under or in connection with these Terms shall be
           subject to the exclusive jurisdiction of the courts located in
           Gorakhpur, Uttar Pradesh.
-        </p>
+        </p> */}
       </div>
     </div>
   );

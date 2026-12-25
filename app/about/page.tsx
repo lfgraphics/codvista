@@ -165,46 +165,6 @@ const page = () => {
             </Card>
           </div>
         </div>
-        <div className="TEAMS">
-          <h1 className="text-center md:text-6xl font-bold text-4xl my-7 mt-14">
-            TEAMS
-          </h1>
-          <div className="mission-vision-values">
-            <p className="text-lg md:text-xl ">
-              <strong className="text-2xl">With a vision</strong> to
-              revolutionize the digital landscape. Founder, Taha Kazmi, a
-              passionate graphics designer + programmer, felt the need for a
-              platform where all digital services could be met under one roof.
-              In 2020, collaborating with (co-founder) Mohammad Saif, a renowned
-              white hat hacker, the idea took flight.
-              <br />
-              <br />
-              Saif's expertise in cybersecurity added a layer of protection,
-              ensuring clients' assets remain secure in an increasingly volatile
-              online world while Taha's creativity and innovative thinking laid
-              the foundation of our digital solutions, allowing us to craft
-              visually stunning designs-integrate them seamlessly.
-              
-              <br />
-              <br />
-              Every team needs balance, and that's where Yusuf Khan, another
-              Co-Founder, comes in. With over six years of experience in local
-              businesses, Khan brings unmatched communication skills to the
-              table. His ability to charm clients and negotiate deals is
-              unparalleled, making him the perfect liaison between Cod Vista and
-              its valued clientele.
-              <br />
-              <br />
-              On top of that, to ensure that every aspect of your project
-              receives the attention and expertise it deserves, we utilize
-              <strong className="text-2xl"> Strategic Outsourcing</strong> as it
-              enables us to tap into a vast network of specialized talent and
-              resources. By collaborating with trusted partners, we remain
-              responsive to the evolving needs of our clients while maintaining
-              the highest standards of quality and efficiency.
-            </p>
-          </div>
-        </div>
       </div>
     </Container>
   );
